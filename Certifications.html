@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="css/Certifications.css">
+
+    </head>
+    <body>
+        <nav>
+            <div class="logo"><a class="lo" href="index.html">BV</a></div>
+
+             <ul class="navbar">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About.html">About me</a></li>
+                <li><a href="Education.html">Education</a></li>
+                <li><a href="Skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="Experience.html">Experience</a></li>
+                <li><a href="Certifications.html" class="active">Certifications</a></li>
+                <li><a href="coding.html">Coding Profiles</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+             </ul>
+        </nav>
+
+        <p class="head">Certifications</p>
+    <div class="container">
+
+         <!-- Certificate 1 -->
+         <div class="card" onclick="openCertificate('img/certfication_img/inamigos.jpg')">
+
+         <div class="image">
+            <img src="img/certfication_img/inamigos.jpg" alt="InAmigos Internship Certificate">
+        </div>
+
+        <div class="certificate-content">
+            <span class="certificate-icon">🏅</span>
+
+            <h3>InAmigos Internship</h3>
+
+            <p class="organization">InAmigos Foundation</p>
+
+            <p class="description">
+                Completed internship focused on web development.
+            </p>
+
+            <div class="tags">
+                <span>Web Development</span>
+                <span>Figma</span>
+                <span>HTML/CSS</span>
+                <span>UI/UX Design</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+     <!-- Certificate 2 -->
+       <div class="card" onclick="openCertificate('img/certfication_img/nptel.jpeg')">
+
+        <div class="certificate-image">
+            <img src="img/certfication_img/nptel.jpeg" alt="NPTEL Certification">
+        </div>
+
+        <div class="certificate-content">
+            <span class="certificate-icon">🏅</span>
+
+            <h3>JAVA CERTIFICATION</h3>
+
+            <p class="organization">NPTEL</p>
+
+            <p class="description">
+              NPTEL Certification Focused on Java with 95% and top 5% among 26k candidates.
+            </p>
+
+            <div class="tags">
+                <span>Java</span>
+                <span>OOPS</span>
+         </div>
+        </div>
+
+     </div>
+
+     <div class="card" onclick="openCertificate('img/certfication_img/hackathon.png')">
+
+        <div class="certificate-image">
+            <img src="img/certfication_img/hackathon.png" alt="NPTEL Certification">
+        </div>
+
+        <div class="certificate-content">
+            <span class="certificate-icon">🏅</span>
+
+            <h3>Women Who Master Hackathon</h3>
+
+            <p class="organization">Logitech & Aspire For Her</p>
+
+            <p class="description">
+              Certificate of Participation in Women Who Master Hackathon.
+            </p>
+
+            <div class="tags">
+                <span>AI</span>
+                <span>Basic ML</span>
+                <span>Problem solving</span>
+         </div>
+        </div>
+
+     </div>
+
+     <div class="card" onclick="openCertificate('img/certfication_img/ai.png')">
+
+        <div class="certificate-image">
+            <img src="img/certfication_img/ai.png" alt="NPTEL Certification">
+        </div>
+
+        <div class="certificate-content">
+            <span class="certificate-icon">🏅</span>
+
+            <h3>Getting Started with AI</h3>
+
+            <p class="organization">IBM</p>
+
+            <p class="description">
+              Completion Certificate of Getting started with Artificial Intelligence by IBM SkillsBuild.
+            </p>
+
+            <div class="tags">
+                <span>Artificial Intelligence</span>
+                <span>Machine Learning</span>
+         </div>
+        </div>
+
+     </div>
+
+     <div class="card" onclick="openCertificate('img/certfication_img/sql basic.png')">
+
+         <div class="image">
+            <img src="img/certfication_img/sql basic.png" alt="SQL basic Certificate">
+        </div>
+
+        <div class="certificate-content">
+            <span class="certificate-icon">🏅</span>
+
+            <h3>Basic SQL</h3>
+
+            <p class="organization">HackerRank</p>
+
+            <p class="description">
+                Basic SQL certification in HackerRank.
+            </p>
+
+            <div class="tags">
+                <span>SQL</span>
+                <span>My SQL</span>
+            </div>
+
+        </div>
+
+        </div>
+
+        <div class="card" onclick="openCertificate('img/certfication_img/java hr.png')">
+         <div class="image">
+            <img src="img/certfication_img/java hr.png" alt="Java Certificate">
+         </div>
+
+         <div class="certificate-content">
+            <span class="certificate-icon">🏅</span>
+
+            <h3>Java Basic</h3>
+
+            <p class="organization">HackerRank</p>
+
+            <p class="description">
+                Basic Java certification in HackerRank.
+            </p>
+
+            <div class="tags">
+                <span>Java</span>
+                <span>OOPS</span>
+            </div>
+
+         </div>
+
+
+     </div>
+  <!-- CERTIFICATE MODAL -->
+
+<div id="certificateModal" class="certificate-modal">
+
+    <div class="certificate-popup">
+
+        <span class="close-btn" onclick="closeCertificate()">
+            &times;
+        </span>
+
+        <img id="certificatePreview"
+             src=""
+             alt="Certificate">
+
+    </div>
+
+</div>
+   <script src="js/cert.js"></script>
+    </body>
+</html>
