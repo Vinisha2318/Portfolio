@@ -164,3 +164,64 @@ body{
    font-size: 19px;
    margin-bottom:45px;
 }
+
+@media (max-width: 768px) {
+    .cont {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+        margin: 40px 25px;
+    }
+
+    .card {
+        padding: 20px 12px;
+    }
+
+    .logo1 {
+        margin: 25px auto;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+
+    .sum {
+        font-size: 18px;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cont {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin: 30px 20px;
+    }
+
+    .card {
+        min-height: 260px;
+        padding: 15px;
+    }
+
+    .logo1 {
+        margin: 20px auto;
+    }
+
+    .heading {
+        font-size: 27px;
+    }
+
+    .sum {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .head2 {
+        font-size: 21px;
+    }
+
+    .para {
+        font-size: 16px;
+        margin-bottom: 30px;
+        overflow-wrap: anywhere;
+    }
+}

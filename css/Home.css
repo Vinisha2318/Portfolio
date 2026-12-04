@@ -240,3 +240,52 @@ body{
         height: 270px;
     }
 }
+@media (max-width: 768px) {
+    .hero {
+        padding: 35px 5%;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .left h1 {
+        font-size: clamp(32px, 7vw, 48px);
+    }
+
+    .left p {
+        font-size: 18px;
+    }
+
+    #profession {
+        min-width: 0;
+        max-width: 100%;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 30px 6%;
+    }
+
+    .left h1 {
+        font-size: clamp(29px, 9vw, 38px);
+        letter-spacing: 1px;
+    }
+
+    .left p {
+        font-size: 16px;
+    }
+
+    #profession {
+        min-width: 0;
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .circle {
+        width: 210px;
+        height: 240px;
+    }
+}

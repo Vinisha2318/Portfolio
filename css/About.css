@@ -137,3 +137,30 @@ body{
    box-sizing: border-box;
     scroll-behavior: smooth;
 }
+@media (max-width: 768px) {
+    .card {
+        margin: 60px 30px;
+        padding: 20px;
+    }
+
+    .card p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        margin: 35px 15px;
+        padding: 15px;
+    }
+
+    .card h2 {
+        font-size: 26px !important;
+    }
+
+    .card p {
+        font-size: 15px;
+    }
+}
+

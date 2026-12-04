@@ -81,3 +81,44 @@ a:hover{
     
 
 }
+@media (max-width: 768px) {
+    body {
+        height: auto;
+        min-height: 100vh;
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .name {
+        font-size: clamp(32px, 8vw, 48px);
+        letter-spacing: 2px;
+    }
+
+    .line {
+        width: min(350px, 85vw);
+    }
+
+    #prof {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin: 20px 0;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .name {
+        font-size: 32px;
+        letter-spacing: 1px;
+    }
+
+    #prof {
+        font-size: 13px;
+        gap: 7px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+    }
+}
