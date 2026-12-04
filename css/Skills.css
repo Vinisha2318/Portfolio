@@ -1,74 +1,93 @@
-.navbar{
-    list-style-type: none;
-    padding:0px;
-    margin:0px;
-    overflow: hidden;
-    border-bottom: solid #07152a;
-    backdrop-filter: blur(10px);
-    padding-bottom: 10px;
+nav {
+    background: #111C35;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    border: 3px solid #60A5FA;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+nav .lo {
+    text-decoration: none;
+    color: white;
+}
+
+/* Navigation links */
+.navbar {
+    list-style: none;
+    padding: 0;
+    margin: 0;
     display: flex;
     justify-content: center;
-    gap:0px;
-    margin-left: 130px;
-}
-nav{
-      background:#111C35;
-      padding: 0 60px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0;
+    border-bottom: solid #07152a;
+    backdrop-filter: blur(10px);
 }
 
-
-body{
-     background-color: #0f172A;
-     margin:0px;
+.navbar li {
+    float: none;
 }
-.navbar a{
+
+.navbar a {
     text-decoration: none;
-    color:#ffffff;
-    font-size: 20px;
-    padding:18px 25px;
-    display:block;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 15px 14px;
+    display: block;
     text-align: center;
-    position:relative;
-    
- }
- .navbar a.active{
-    color:#ffffff;
- }
+    position: relative;
+}
 
- .navbar a.active::after{
-    content:"";
-    position:absolute;
-    bottom :-3px;
+.navbar a.active {
+    color: #ffffff;
+}
+
+.navbar a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 2px;
     transform: translateX(-50%);
-    left:50%;
-    width:8px;
-    height:8px;
-    background:#60A5FA;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    background: #60A5FA;
     border-radius: 50%;
     box-shadow: 0 0 10px #60A5FA;
- }
- .navbar li{
-    float:left;
-
- }
- .logo{
-  width:45px;
-  height:45px;
-  border-radius: 50%;
-  display:flex;
-  border: 3px solid #60A5FA;
-  justify-content: center;
-  align-items: center;
-  margin-left:30px;
-  margin-top: 10px;
-  float: left;
-  color:#ffffff;
-  padding:0px;
 }
-nav .lo{
-   text-decoration: none;
-   color:white;
 
+/* Tablet */
+@media (max-width: 1000px) {
+    nav {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .navbar a {
+        font-size: 16px;
+        padding: 12px 10px;
+    }
+}
+body{
+     background-color: #0f172A;
 }
 *{
    box-sizing: border-box;
