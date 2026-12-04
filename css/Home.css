@@ -166,26 +166,77 @@ body{
   }
 
  }
- .Buttons a{
-  text-decoration: none;
-  color:#cae2ef;
-  font-size: 18px;
-  margin-right: 50px;
-  background:transparent;
-  border: 1px solid #00BFFF;
-  padding:10px 20px;
-  border-radius: 20px;
+ .Buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
- }
- .Buttons a:hover{
-  background-color: white;
-  color:black;
-  font-weight: 600;
-
-
- }
+.Buttons a {
+    text-decoration: none;
+    color: #cae2ef;
+    font-size: 18px;
+    margin-right: 0;
+    background: transparent;
+    border: 1px solid #00BFFF;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
  #profession{
   display:inline-block;
   min-width: 250px;
   letter-spacing: 2px;
  }
+@media (max-width: 600px) {
+
+    .hero {
+        height: auto;
+        min-height: 85vh;
+        flex-direction: column;
+        justify-content: center;
+        gap: 40px;
+        padding: 40px 8%;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .left h1 {
+        font-size: 38px;
+    }
+
+    .left h3 {
+        font-size: 20px;
+    }
+
+    .left p {
+        width: 100%;
+        font-size: 17px;
+    }
+
+    .Buttons {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .Buttons a {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .circle {
+        width: 240px;
+        height: 270px;
+    }
+}
