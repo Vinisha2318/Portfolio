@@ -9,6 +9,7 @@ A personal portfolio website showcasing my profile, education, technical skills,
 
 ## Project Structure
 
+```text
 Portfolio/
 │
 ├── html/
@@ -17,11 +18,11 @@ Portfolio/
 │   ├── about.html
 │   ├── education.html
 │   ├── skills.html
-|   |__ Projects.html
-|   |__ experience.html
 │   ├── certifications.html
 │   ├── coding.html
 │   ├── contact.html
+│   ├── projects.html
+│   └── experience.html
 │
 ├── css/
 │   ├── [respective CSS files]
@@ -39,8 +40,9 @@ Portfolio/
     ├── projects_img/
     ├── skills_img/
     └── photo_img
+```
 
-# Features
+## Features
 - Personal introduction and profile
 - Educational background
 - Technical skills
@@ -50,8 +52,10 @@ Portfolio/
 - Internship and experience details
 - Contact information
 
-# Live Demo
+## Live Demo
 [View My Portfolio](YOUR_GITHUB_PAGES_LINK)
 
-# Author
+## Author
 **Vinisha Reddy**
+
+B.Tech Computer Science Student
