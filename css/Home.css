@@ -188,6 +188,10 @@ body{
     white-space: nowrap;
     box-sizing: border-box;
 }
+.Buttons a:hover{
+        transform: translateY(-3px) scale(1.003);
+    box-shadow: 0 12px 17px rgba(100,100,100,0.3);
+}
  #profession{
   display:inline-block;
   min-width: 250px;
@@ -289,3 +293,4 @@ body{
         height: 240px;
     }
 }
+
